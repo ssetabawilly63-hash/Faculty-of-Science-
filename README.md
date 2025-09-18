@@ -1,2 +1,2 @@
-# Faculty-of-Science-
+# Faculty-of-Science
 Coursework 
